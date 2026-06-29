@@ -1,0 +1,661 @@
+# The ASF licenses this file to You under the Apache License, Version 2.0
+# (the "License"); you may not use this file except in compliance with
+# the License.  You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+#-----------------------------------------------------------------------
+#some test synonym mappings unlikely to appear in real input text
+#aaafoo => aaabar
+#bbbfoo => bbbfoo bbbbar
+#ccfoo => cccbar cccbaz
+#fooaaa,baraaa,bazaaa
+
+# Some synonym groups specific to this example
+GB,gib,gigabyte,gigabytes
+MB,mib,megabyte,megabytes
+Television, Televisions, TV, TVs
+#notice we use "gib" instead of "GiB" so any WordDelimiterGraphFilter coming
+#after us won't split it into two words.
+
+# Synonym mappings can be used for spelling correction too
+pixima => pixma
+
+#jobdesk synonyms test
+osli => software entwickler
+bami =>CTO
+
+# Hafiz Shafiq Update - Example 
+#Softwareentwickler,Developer,Software Enginer,Software Entwickler,Programmierer,Coder,Hacker
+Absatzplaner, Category Planner, Market Planner, Category Manager, Marketingplaner, Produktmanager, Produktemengenplaner
+Absenzenmanager, Arbeitszeitexperte, Integrationsmanager, Sicherheitsbeauftragter
+Account Manager, Territory Account Manager, Verkaufsberater, Agent, Aussendienstmitarbeiter, Sales Executive, Junior Sales Executive, Customer Service Manager, Key Account Manager, Kundenbetreuer
+Accounting-Project-Manager, Prozessmanager, Projektablaufoptimierer
+After Sales Manager, Complaint Manager, Reklamations-Gutachter,, Kundenrückgewinnungsmanager, Reklamationsmanager
+Agentur Controller, Business Unit Controller, Controller, Agentur-Zuarbeiter
+Agrarmanager, Agrarbetriebswirt, Agro-Treuhänder, managementorientierte Landwirt
+Aktienanalyst, Equity Analyst, Buy Side Equity Analyst, Finanzanalyst, Sell Side Equity Analyst, Konjunkturbeobachter
+Aktuar, Versicherungsmathematiker, Wirtschaftsprüfer, Reservenhüter
+Alliance Manager, Allianzenmanager, Netzwerkmanager, Cluster Manager, Key Account Manager, Netzwerk-Koordinierer
+Amtsvormund, Strassensozialarbeiter, Lebensberater
+Animationsdesigner, 3D-Designer, Computer-Animator, Computer-Animateur, Computer-Grafik-Designer, 3D-Animateur, 3D-Artist, Mediengestalter, Mediendesigner, Medienoperator, Gamedesigner, Screendesigner, Effekt-Künstler Neuen Medien
+Anlageberater, Firmenkundenberater, Privatkundenberater, Vermögensberater, Advisor Private Clients, Kundengeldberater
+Antiquitäten- und Kunsthändler, Auktionator, Kunst-Broker
+Anwaltssekretär, Paralegal
+Anwendungs-Betreuer, EDV-Betreuer, Informatikanwender-Supporter
+Anzeigenkontakter, Anzeigenverkäufer (online), Anzeigenverkäufer (Printmedien), Medienflächenverkäufer
+Anzeigenverkäufer (online), Anzeigenkontakter, Anzeigenverkäufer (Printmedien), Website-Flächen-Verkäufer
+Anzeigenverkäufer (Printmedien), Inserateverkäufer, Telefonverkäufer Rubrikeninserate, Anzeigenkontakter, Anzeigenverkäufer (online), Zeitungsinserateplatzverkäufer
+Applikationsentwickler, Applikations-Entwickler, Analytiker-Programmierer, Anwendungsoftware-Entwickler, Applications Engineer, Fachinformatiker-Anwendungsentwicklung, klassische Programmierer
+Applikations-Integrator, Applikationsintegrator, IT-Komponentenmanager
+Approvals Manager, Qualitätsmanager, firmeninterne Konsumentenschützer
+Arbeits- und Organisationspsychologe, Betriebspsychologe, Unternehmenspsychologe
+Arbeitsagoge, Arbeitstrainer, Arbeitserzieher, Integrationsmanager, Arbeits-Coach
+Arbeitserzieher, Arbeitsagoge, Integrationsmanager, Behindertenförderer
+Arbeitsmarktberater, Arbeitsberater, Personalberater, Berufsberater, Berufs- und Studienberater, Berufs- und Studienberater
+Arbeitsplatz-Auditor, Arbeitsplatzgestalter, Arbeitsplatzbewerter, Arbeitsplatzoptimierer
+Arbeitsplatzbewerter, Arbeitsplatz-Auditor, Arbeitsplatzkostenoptimierer
+Arbeitsvorbereiter, AVOR-Mitarbeiter, CAM-Organisator, Arbeitsvorbereiter
+Arbeitszeitexperte, Absenzenmanager, Arbeitszeitoptimierer
+Archäologe, Vergangenheitsforscher
+Architekturmodellbauer, Modellbauer
+Archivar, Bibliothekar, Dokumentalist, Informationsbroker, wissenschaftliche Dokumentenverwalter
+Area Sales Manager, District Sales Manager, Gebietsverkaufsleiter, Regionalverkaufsleiter, Verkaufsleiter, regionale Verkaufsleiter
+Art Buyer, Einkäufer, Bildmaterial-Einkäufer
+Art Director, Art Direktor, für alles Optische verantwortliche Werber
+Arzt- und Spitalsekretär, Medizinischer Sekretär, Arzt- und Spital-Administrator
+ASIC-Techniker, Steuerungstechniker
+Asset Manager, Vermögensverwalter, Finanzverwalter, Portfoliomanager, Vermögensmanager
+Associate, Junior Berater, Junior Consultant, Unternehmensberater, Junior Berater
+Astrologe, Sterndeuter
+Astronom, Astrophysiker, Himmelswissenschafter
+Atelierleiter, Marketingrealisationskoordinator
+Atem-, Sprech- und Stimmlehrer, Atem-Pädagoge
+Audio Ingenieur, Toningenieur, Tonmeister, Audio Engineer, Tontechnik-Spezialist
+Audiometrist, Gehörzustandsprüfer
+Audiovisueller Gestalter, Audiovisio-Künstler
+Auditor, Audit Manager, Internal Auditor, betriebswirtschaftliche Polizist
+Aufnahmeleiter, Filmdrehorganisator
+Auktionator, Online-Auktionator, Antiquitäten- und Kunsthändler, Brand Auktionator, Versteigerungsmanager
+Ausbilder, Erwachsenenbildner, Trainer, Seminarleiter, Checkkapitän, Dozent, Erwachsenenlehrer
+Aussenhandelsassistent, Aussenhandelssekretär, Fremdsprachensekretär, Europa-Sekretär, European Management Assistant
+Automatikfachmann, Automatisierer
+Backoffice-Mitarbeiter, administrative Zuarbeiter
+Bankfachexperte, Bankfachmann
+Bankfachmann, Bankfachexperte
+Bankleiter, Bankfilialleiter, Filialleiter, regional verankerte Banker
+Baubiologe, Bauökologe, Bauökologe
+Baukostenplaner, Bauprozessmanager, Cost Engineer, Baukosten-Controller
+Bauprojektleiter, Bauleiter, Baumanager, Bauprozessmanager
+Bauprozessmanager, Baukostenplaner, Bauprojektleiter, nachhaltige Baumeister
+Behindertenpädagoge, Heilpädagogischer Fachbetreuer, Heilpädagoge, Behinderten-Coach
+Beleuchter, Lichttechniker, Lighting/Studio Electrician
+Berater in Erziehungs-, Schul- und Familienfragen
+Berufs- und Studienberater, Bildungs- und Berufsinformator, Berufsberater, Berufs- und Laufbahnberater, Berufsorientierungstrainer, Arbeitsmarktberater
+Beteiligungsmanager, Venture Capitalist
+Betrieblicher Sozialberater, Die dargebotene Hand einer Unternehmung
+Betriebsausbilder, Personalentwickler, Leiter Lehrlingswesen
+Betriebsbuchhalter, Buchhalter, Finanzbuchhalter, Lohnbuchhalter, Zahlenüberprüfer
+Betriebsleiter, CTO, Chief Technical Officer, Technischer Leiter, Technischer Direktor, Technikverantwortliche
+Betriebswirtschafter des Gewerbes, Business Unit Manager, Geschäftsführer, KMU-Chef
+Bibliothekar, Archivar, Dokumentalist, Informationsbroker, Bücher-Archivar
+Billing Manager, Billings Administrator, Revenue Accountant, Commissions Specialist
+Biologielaborant, Chemielaborant
+Biologisch-technischer Assistent
+Booker, Auftragsvermittler, Manager, Kulturagent, Auftragsvermittler
+Börsenhändler, Trader
+Brand Auktionator, Auktionator
+Brand Consultant, Mission Director, Brand Manager, Marken-Coach
+Brand Manager, Brandmarketing Manager, Markenmanager, Markenverantwortlicher, Brand Consultant
+Broker, Börsenhändler
+Buchhalter, Finanzbuchhalter, Betriebsbuchhalter, Finanzbuchhalter
+Buchhändler, Buchhandlungsexperte
+Business Analyst, Business Planning Analyst, Systemanalytiker
+Business Development Manager, Unternehmensplaner, Strategic Manager, Business Developer, Expansionsmanager, Corporate Developer, New Business Developer, Stratege
+Business Process Engineer, Businessprozess-Manager, Business-Process-Analyst, Informatik-Organisator
+Business Unit Controller, Agentur Controller, Controller
+Business Unit Manager, Leiter der Geschäftsstelle, Geschäftsstellenleiter, Profit Center-Leiter, Niederlassungsleiter, Branch Manager, Betriebswirtschafter des Gewerbes, Geschäftsführer, Tochtergesellschaftsführer
+Buy Side Equity Analyst, Aktienanalyst, Aktienanalyst, Buy Side Equity Analyst, Finanzanalyst, Private Equity Analyst, Sell Side Equity Analyst
+C&N Specialist, Contracts and Negociations Specialist, Contracts and Negociations Manager, Contract Manager
+CAD-Konstrukteur, CAD-Anwendungstechniker
+CAD-Spezialist, elektronische Zeichner
+Call Center Agent, Telemarketer, Hotline-Supporter, Hotline-Agent, Callcenter-Mitarbeiter, Hotline-Consultant, Contact Center Agent, Call Center Manager, Call Dispatcher, Customer Care Agent
+Call Center Consultant, Call Center Berater, Call Center Manager
+Call Center Manager, Call Center Teamleiter, Contact Center Manager, Call Center Agent, Call Center Consultant, qualifizierte Telefonist
+Call Dispatcher, Call Center Agent
+CAM-Organisator, Arbeitsvorbereiter, CAM-Techniker, PPS-Systembetreuer
+Campaigner, Campaign Manager, Non Profit Manager, Non-Profit-Marketer
+CAM-Techniker, CAM-Organisator, PPS-Techniker
+Case Manager, Patientenbetreuer, Fallberater, Fallmanager, Integrationsmanager, Heilungsprozessmanager
+Cash Manager, Treasurer, Geldfluss-Optimierer
+Caster, Filmarchitekt, Schauspieler-Rekrutierer
+Category Manager, Cat Man, Product Category Manager, Absatzplaner, Key Account Manager, Produktmanager, Sortiments-Integrator
+Caterer, Verpflegungsmanager, Catering Manager, Food- & Beverage-Manager, Party-Dirigent
+CBT-Autor, WBT-Autor, CBT-Author, elektronische Drehbuchautor
+Change Control Ingenieur, Change Control Engineer
+Change Manager, Change Agent, Mediator, Veränderungsmanager
+Channel Marketing Specialist, Channel Marketing Spezialist, Vertriebskanal-Verantwortlicher, Key Account Manager, Vertriebskanal-Betreuer
+Chat Supporter, Online Moderator, Chat-Manager
+Checkkapitän, Ausbilder, Pilotentrainer
+Chemielaborant, Biologielaborant, Chemikant
+Chemikant, Chemielaborant
+Chip Designer, Chip-Entwickler
+Choreograph, Inszenierungs-Manager
+City Manager, Standort-Marketer, Standortmarketer
+Claims Mitarbeiter, Claims Advisor, Claims Spezialist, Schadenmanager, Schadenabwickler
+Client Service Account Manager, Key Account Manager
+Cluster Manager, Alliance Manager, Key Account Manager
+CNC Fachkraft, CNC Programmierer, Produktionsmaschinen-Verantwortliche
+CNC Programmierer, CNC Fachkraft
+Coach, Mentalcoach, Karriere-Betreuer
+Comedy Autor, Komödien-Autor, Drehbuchautor
+Comic Zeichner, Illustrator
+Commissions Specialist, Billing Manager
+Commodity Buyer, Commodity Manager, Einkaufsleiter, Einkäufer, Rohstoff-Einkäufer
+Community Interpreter, Mediator, Sozialdolmetscher
+Community Manager, Community Specialist, Online Moderator, Online-Animateur
+Compensation Manager, Manager Compensation & Benefits, Payroll Specialist, Gehaltsprofi
+Compliance Officer, Ethikverantwortlicher, Ethik-Manager, Compliance Manager, Unternehmensethikanwalt
+Computerlinguist, Neurolinguist, Patholinguist, Linguist, Sprachprogrammierer
+Conference Manager, Sitzungsmanager, Kongressmanager, Tagungsorganisator
+Conferencier, Publikumsdirigent
+Consulting Engineer, Beratungsingenieur
+Content Manager, Inhalts-Manager, Manager Site-Content, Online-Redaktor, Online Redakteur, moderne Publizist
+Continuity Manager, Etappen-Filmdreh-Organisator
+Contract Manager, Contracts Administrator, Contracts Specialist, C&N Specialist, Fulfillment Manager
+Controller, Issues Manager, Financial Controller, Strategischer Controller, MIS-Verantwortlicher, Agentur Controller, Business Unit Controller, Cost Accounting Analyst, Fonds Controller, Marketing Controller, Reporting Specialist, Store Accounting Analyst, interne Unternehmensberater
+Copy Director, Chef Texter, Werbe-Cheftexter, Texter, Werbetextverantwortliche
+Corporate Finance Consultant, Finanzierungsberater
+Corporate Lawyer, Unternehmensjurist, Inhouse-Anwalt
+Corporate Profiler, Image-Macher
+Corporate Value Consultant, Due Diligence Manager, Unternehmensbewertungsspezialist
+Cost Accounting Analyst, Controller, Store Accounting Analyst
+Cost Engineer, Estimator, Kalkulant, Baukostenplaner, Kostenmanager
+Creative Director, Kreativ-Geschäftsführer, Kreativverantwortliche
+Creative Producer, kreative Umsetzer
+Credit Recovery Manager, Kreditspezialist Recovery, Kreditspezialist
+Croupier, Spielkoordinator
+Customer Care Agent, Call Center Agent
+Customer Service Manager, Kundenbetreuer, Customer Support Representative, Customer Service Coordinator, Account Manager, Kundendienstleister
+Cutter, Video Editor, Filmeditor
+Data Mining Spezialist, Data Mining Experte, Data Analyst, Datenanalyse-Spezialist, Data Warehouse Analyst, Data Warehouse Architekt, Databasemarketing Manager, Datenanalyse-Spezialist
+Data Warehouse Analyst, Business Warehouse Analyst, Data Mining Spezialist, Data Warehouse Architekt, Data Warehouse Engineer, Databasemarketing Manager, Datenarchitekt, Datenaufbereiter
+Data Warehouse Architekt, Warehouse Architekt, Data Mining Spezialist, Data Warehouse Analyst, Data Warehouse Engineer, Wissenstool-Architekt
+Data Warehouse Engineer, Data Warehouse Entwickler, Data Warehouse Analyst, Data Warehouse Architekt, Wissenstool-Entwickler
+Database Manager, Datenbank-Manager, moderne Datenpfleger
+Databasemarketing Manager, Database-Marketing-Spezialist, Listmanager, Listbroker, Data Mining Spezialist, Data Warehouse Analyst, moderne Datenberater
+Datatypist, Datenerfasser
+Datenadministrator, Daten-Administrator, Data Manager, Daten-Bibliothekar
+Datenarchitekt, Daten-Architekt, Datenmanagement-Spezialist, Data Warehouse Analyst, Datenmodell-Spezialist
+Datenbank Spezialist, DB-Manager, Datenbankspezialist, Datebankeinsatzmanager
+Datenbankadministrator, Datenbank-Administrator, Database-Administrator, Data-Manager, Data-Builder, Database-Engineer, Data-Factoy-Steward, Netzwerkadministrator, PC/LAN-Supporter, Datenbank-Hüter
+Datenbankprogrammierer, Datenbankentwickler, Datensystematiker
+Datenschutzbeauftragter, Datenschutz-Verantwortlicher, Datenschutz-Spezialist, Datenschutzspezialist, Datenschutz-Koordinator, Datenschutzkoordinator, Datenhüter
+Dekontaminateur, Entseuchungsexperte
+Demograph, Sozialforscher, Sozialentwicklungsbeobachter
+Departementsekretär, Parteisekretär, Departementsmanager
+Design Engineer, Produktdesigner
+Designer, Grafik-Designer, Stylist (Mode)
+Didaktik-Koordinator, Lehrmittel-Optimierer
+Diplomat, Schweizvertreter
+Direktionsassistent, Direktionssekretär
+Direktionsbevollmächtigter (Versicherung)
+Direktmarketing-Manager, Direktmarketing-Planer
+Distribution Manager, Vertriebsmanager, Vertriebskanalmanager
+Dokumentalist, Archivar, Bibliothekar, Dokumentar, Kundendokumentations-Spezialist, Medizindokumentar
+Dokumentar, Archivar, Dokumentalist
+Dolmetscher, Gebärdensprachdolmetscher, Uebersetzer, Verhandlungsdolmetscher
+Dozent, Seminarleiter, Lehrer, Ausbilder, Fach-Trainer
+Drehbuchautor, Screenwriter, Scriptwriter, Comedy Autor, Storyliner
+Drogist, Medikamentenberater
+DTP-Layouter, DTP-Operator, DTP-Designer, DTP-Setzer, DTP-Spezialist, Druckvorlagenhersteller
+E-Commerce-Manager, Internet-Business-Manager, E-Business-Manager, E-Commerce-Consultant, modere Vertriebsmanager
+Efficient Consumer Response Manager, ECR-Manager
+Eheberater, Lebensberater
+Einkäufer, Purchasing Manager, Art Buyer, Commodity Buyer, Einkaufsleiter, Supply & Provisioning Manager
+Einkaufsleiter, Beschaffungsleiter, Commodity Buyer, Einkäufer
+Einkaufszentrumsleiter, Leiter Einkaufszentrum, Warenhausleiter, Grossfilialleiter
+Einrichtungsberater, Wohnberater
+Electronic Marketing Manager, Dot.com Manager
+Electronic Ordering Specialist
+Email-Agent, Email-Redakteur, moderne Kundendialogmanager
+Email-Redakteur, Email-Redaktor, Email-Agent, Email-Botschafter
+E-Marketer, E-Marketingverantwortlicher, Internetmarketer, Internetmarketingverantwortlicher
+Energieberater, Solarberater, Solarfachberater, Energiemanager, Energiequellen-Entscheidungsunterstützer
+Energiebroker, Energietrader, Stromhändler, Energieversorgungsmanager, Energie-Vermittler
+Engagement Manager, IT-Projektkundenbetreuer, Key Account Manager, IT-Projekt-Kundenbetreuer
+Engineer for mobile communication, Mobilnetzingenieur
+Engineering Controller, F&E-Controller
+Entwicklungs-Ökonom, Entwicklungsländer-Consultant
+Erbschaftsberater, Steuerexperte, Erbverteilungsberater
+Ernährungsberater, Oekotrophologe
+ERP Administrator, MIS-Pfleger
+ERP Consultant, MIS-Consultant
+Ethical Hacking IT Security Spezialist, offizielle Hacker
+Europa-Assistent, Europa-Sekretär, internationale Assistent
+Europäischer Werbemanager, Europäischer Kommunikationsmanager
+Europa-Sekretär, Europa-Assistent, Fremdsprachen-Assistent
+European Management Assistant, EMA, International Management Manager, Aussenhandelsassistent
+European Price Manager, European Pricing Manager
+Eventmanager, Event-Manager, Ereignis-Manager, Messe- und Eventmanager, Event-Manager-Specialist, Referent Event-Marketing, Event-Researcher, Modeschau-Koordinator, Sportevent-Organisator, Eventverantwortliche
+Event-Researcher, Eventmanager, Event-Kundschafter
+Expertensystem-Architekt, Architekt wissensbassierte Systeme, XPS-Architekt, Expertensystem-Entwickler, Künstliche-Intelligenz-Konzepter
+Expertensystem-Entwickler, Entwickler wissensbassierte Systeme, XPS-Entwickler, Expertensystem-Architekt, Künstliche-Intelligenz-Entwickler
+Exportfachmann, Exportfachkraft, Export-Spezialist, Exportleiter, Frachtagent, Auslandversender
+Exportleiter, Exportverantwortlicher, Exportfachmann, verantwortliche Auslandversender
+Facility Manager, Gebäude-Manager, Gebäudeverwalter, Gebäudeunterhalter
+Fakturist, Inkasso-Spezialist, Rechnungsstellungs-Controller
+Farb- und Stilberater, Color-Consultant, Farb- und Modestilberater, Farbdesigner
+Farbdesigner, Farb- und Stilberater
+FFF-Producer, FFF-Berater
+Filialleiter, Store Manager, Bankleiter
+Film- und Medienmanager, Film- und Fernsehmanager
+Filmarchitekt, Szenenbildner, Filmausstatter, Bühnenbildner, Production Designer, Set Designer, Visual Consultant, Caster
+Filmhändler, Film-Verleiher
+Film-Verleiher, Filmhändler
+Finanz- und Anlage-Experte, Finanzberater
+Finanz- und Rechnungswesenfachmann, Fachmann im Finanz- und Rechnungswesen, Finanz- und Rechnungswesenfachkraft
+Finanzanalyst, Product Reporting Manager, Investment Strategist,, Aktienanalyst, Buy Side Equity Analyst, Private Equity Analyst, Sell Side Equity Analyst, Finanzdatensammler
+Finanzbuchhalter, Financial Accountant, Betriebsbuchhalter, Buchhalter, Lohnbuchhalter
+Finanzleiter, Chief Financial Officer, CFO, Finanzchef, Leiter Finanzen
+Finanzplaner, Financial Planner
+Firewall-Administrator, Fraud Analyst
+Firmenkundenberater, Key Account Manager, B2B-Verkäufer
+Fitness-Instruktor, Fitnessbetreuer, Fitness-Coach
+Flash Designer, PC-Animationskünstler
+Flight Attendant, Cabin Crew Member, Steward, Seasonal Flight Attendant, Purser
+Flugdienstberater, Dispatcher, Flugdienstleiter, Flugverkehrsleiter
+Flugverkehrsleiter, Flugdienstberater, Flugdienstleiter
+Fonds Controller, Fund Controller, Controller
+Fonds Manager, Fund Manager
+Food- & Beverage-Manager, Wirtschaftsdirektor, Restaurantleiter, Service-Manager, Food-&-Beverage-Direktor, Caterer, Gastro-Unternehmer
+Foreign Assignment Specialist, Expat Specialist, Ausland-Crew-Betreuer
+Forschungsmanager, Leiter Forschung und Entwicklung
+Fotofinisher, Foto-Journalist, Fotograf
+Fotograf, Foto-Journalist, Fotofinisher
+Foto-Journalist, Fotofinisher, Fotograf
+Frachtagent, Exportfachmann, Speditionsfachmann
+Fraud Analyst, Betrugsanalytiker, IT-Security-Manager, Firewall-Administrator
+Fremdsprachen-Assistent, Europa-Sekretär
+Fundraiser, Fundraising Spezialist, Akquisitionsmanager, Fundraising Manager, Spendenmanager, Non-Profit-Marketer, Sponsoring Manager, Nonprofit-Marketer
+Fundusverwalter, Kostümverwalter
+Funeralmaster, Bestattungsinstitutsleiter
+Galerist, Kunst-Fachhändler
+Gamedesigner, Spielentwickler
+Garten- und Landschaftsarchitekt, Gartendesigner
+Gastro-Unternehmer, Wirt, Hospitality Unternehmer, Food- & Beverage-Manager, Kost- und Logis-Manager
+Gebärdensprachdolmetscher, Gehörlosendolmetscher, Dolmetscher, Uebersetzer, Verhandlungsdolmetscher, Körpersprachkommunikator
+Gebäudetechniker, Gebäudeinfrastrukturmanager
+Gemeindeammann, Grundbuchverwalter, Zivilstandesbeamter, Gemeinde-Manager
+Gemeindeschreiber, Stadtschreiber
+Generalsekretär, Instituts-CEO
+Geräteinformatiker, Informatiker (Berufslehre)
+Geschäftsführer, Geschäftsleiter, CEO, Chief Executive Officer, Managing Director, Betriebswirtschafter des Gewerbes, Business Unit Manager, Chef
+Geschäftsleitungsassistent, Executive Assistant, Management-Assistent, Die rechte Hand des CEOs
+Gesundheits- und Krankenpfleger
+Gesundheitsberater, Gesundheitsmanager, Medical-Manager, Gesundheitswirt, Gesundheitspädagoge, Gesundheitserzieher, wirtschaftliche Gesundheitsoptimierer
+Gewerbeinspektor, Bürger-Schützer
+Ghostwriter, Redenschreiber, Schreiber im Hintergrund
+Global Risk Management Consultant, Risk Manager
+Grafologe, Schriftanalysierer
+Grundbuchverwalter, Gemeindeammann, Notar
+Gründungsberater, Start-Up Berater
+Hardware-_Software-Planer, HW-/SW-Planer, Kapazitäts-Planer
+Head of Operations, Operations Manager, Speditionsleiter, Wertschöpfungsketten-Optimierer
+Headhunter, Managerkopfjäger
+Heilpädagoge, Behindertenpädagoge, Behinderten-Coach
+Help-Desk-Support-Specialist, Help-Desk-Officer, Help-Desk-Berater, Hotline-Berater
+Host, Urlaubsorganisator
+Hotel- und Gastrofachmann, Hotelier-Restaurateur, Restaurateur-Hotelier
+Hotelempfangs- und -administrationsleiter
+IC-Berater, IC-Supporter
+IC-Systemspezialist, IC-System-Spezialist, Integrationstester
+IC-Techniker, IC-/DV-Unterstützer, IC-/DV-Koordinator
+Ideenmanager, Manager Vorschlagswesen, Innovation-Manager, Idea-Manager, Wissensmanager, Ideenentwickler
+Illustrator, Zeichner, Wissenschaftlicher Illustrator, Comic Zeichner
+Immobilien-Akquisiteur, Akquisiteur Immobilien, Akquisiteur Immobilien-Dienstleistungen, Immobilien-Schätzer, Immobilien-Treuhänder, Immobilien-Verwalter, Immobilienmakler, Immobilieninvestor
+Immobilienmakler, Immobilien-Akquisiteur, Immobilien-Schätzer, Immobilien-Treuhänder, Immobilien-Verwalter
+Immobilien-Schätzer, Immobilien-Sachverständiger, Immobilien-Akquisiteur, Immobilien-Treuhänder, Immobilien-Verwalter, Immobilienmakler, Immobilienbewerter
+Immobilien-Treuhänder, Immobilien-Akquisiteur, Immobilien-Schätzer, Immobilien-Verwalter, Immobilienmakler
+Immobilien-Verwalter, Immobilienbewirtschafter, Liegenschaften-Bewirtschafter, Immobilien-Akquisiteur, Immobilien-Schätzer, Immobilien-Treuhänder, Immobilienmakler
+Importfachmann, Importierer
+Inbetriebnahmeleiter, Inbetriebnehmer
+Incentive-Manager, Extrinsischer Motivationsspezialist
+Industrial Designer, Industriedesigner, Produktdesigner, ECO-Designer, Produkte-Gesichtgeber
+Infografiker, Grafiker, Informationsgrafiker
+Informatik-Ausbilder, Informatik-Trainer, Informatik-Instruktor
+Informatik-Berater, Informatikberater, IT Consultant
+Informatik-Controller, Informatikcontroller, EDV-Controller
+Informatiker, Fachinformatiker
+Informatik-Methodiker, Methodiker
+Informatik-Revisor, Informatikrevisor
+Informatik-Sicherheitsbeauftragter
+Informatik-Trainer, Anwendungstrainer
+Informationsbroker, Info-Broker, Informationsvermittler, Wissensvermittler, Informationsspezialist, Archivar, Bibliothekar, Wissensvermittler
+Informationschef, Medienkontakter
+Informationssystem-Architekt, Informatik-Architekt
+Inkasso-Spezialist, Debitoren-Spezialist, Debitoren-Manager, Credit & Collection Manager, Fakturist, Schuldenmanager
+Innenarchitekt, Raumdesigner
+Innovationsmanager, Innovation Agent, Chief Envisioner, Irritation Manager, Enlightment Specialist, Agent for Complexity, Chief Evolution Organizer
+Institutional Advisory Supporter
+Integrationslehrer, Begleitlehrer
+Integrationsmanager, Absenzenmanager, Arbeitsagoge, Arbeitserzieher, Case Manager
+Integrationstester, IC-Systemspezialist
+International Relocation Specialist, Expat Consultant, Expatriate Consultant, Expatriate Berater, Expat Berater, Expatriate, Spezialist, Expat Spezialist
+International Systems Coordinator
+Investment Consultant, Relationship Manager
+Investor Relations Manager, IR Manager
+IT Services Engineer, IT Manager, IT Service Ingenieur
+IT Solution Architect, Systemarchitekt
+IT-Consultant, IT-Berater
+IT-Leiter, Leiter IT, Leiter EDV, CIO, Leiter Rechenzentrum
+Journalist, Online Redakteur
+Jugendbetreuer, Kinder- und Jugendberater
+Kalkulator, Kalkulant, harte Rechner
+Kaufmännischer Angestellter, Kaufmännischer Sachbearbeiter
+Kaufmännischer Leiter, Leiter Finanzen und Administration, Leiter Administration, Head of Administration, COO, Leiter Zentrale Dienste, Supportverantwortliche
+Key Account Manager, Grosskunden-Manager, Client Partner, Account Manager, Alliance Manager, Category Manager, Channel Marketing Specialist, Client Service Account Manager, Cluster Manager, Engagement Manager, Firmenkundenberater, Relationship Manager, Technischer Berater, Trade Marketing Manager, Schlüsselkunden-Betreuer
+Klinikcontroller, Spitalcontroller
+Klinischer Linguist, Neurolinguist, Patholinguist
+Knowledge Engineer, Wissensingenieur, Wissensmanagement-Systementwickler
+Kommunikationschef, Kommunikationsspezialist, Das Geschäftsleitungs-Sprachrohr
+Kompetenzzenter Manager, Manager Competence Center, Wissenskoordinator
+Konferenzmanager, Tagungsveranstalter, Tagungsorganisator
+Konstruktionsleiter, Leiter Konstruktion
+Konsul, Konsulardienstbeamter, Bürger-Betreuer im Ausland
+Konsulardienstbeamter, Konsul
+Kontakter, Kundenberater, Kunden verlängerte Arm Kunden
+Konzeptioner, Multimedia-Konzeptioner
+Koordinator, RZ-Koordinator Systementwicklung, RZ-Applikations-Spezialist
+Korrektor, Publikations-Qualitätsmanager
+Kostenrechner, Kostenjäger
+Kreditberater, Credit Consultant
+Kreditspezialist, Kredit-Analyst, Kreditmanager, Credit Manager, Credit Recovery Manager
+Kulturagent, A&R-Manager, Artist and Repertoire Manager, Booker, Künstlervermittler
+Kulturmanager, Kunstvermittler
+Kundendokumentations-Spezialist, Dokumentalist, Kundendaten-Dokumentalist
+Kundenrückgewinnungsmanager, Retention Manager, After Sales Manager, interne Kundenanwalt
+Kunstberater, Kunstinteressierte-Betreuer
+Kunststofftechnologe, Kunststofftechniker, Kunststoffingenieur
+Lagerlogistiker, Materialwirtschafter, Materialienverwalter
+Landschaftsarchitekt, Umweltdesigner
+Launch Manager, Markteinführungs-Profi
+Leasingfinanzierungs-Spezialist
+Lebensberater, Personal Coach, Eheberater, Mentalcoach, persönliche Lebenshelfer
+Legal Manager, Rechtsberater, Legal Affairs Manager; Risk Manager, Legal Counsel, Rechtsprüfer
+Leiter Forschung und Entwicklung, F&E-Leiter, Forschungsmanager, Technologiefortschritts-Verantwortliche
+Leiter Lehrlingswesen, Berufsausbilder, Lehrlingsverantwortlicher, Betriebsausbilder, Lehrlingsbetreuer
+Leiter Rechenzentrum, RZ-Leiter, IT-Leiter
+Leiter Zentrale Dienste, Kaufmännischer Leiter
+Linguist, Linguist, Computerlinguist, Computersprach-Entwickler
+Logistiker, Logistikfachmann
+Logistikleiter, Speditionsleiter
+Lohnbuchhalter, Payroll-Executive, Payroll-Verantwortlicher, Betriebsbuchhalter, Finanzbuchhalter, Lohnadministrator
+M&A-Spezialist, Mergers & Acquisitions Manager, Projektanalyst M&A, Fusionsmanager
+Management-Assistent, Geschäftsleitungsassistent
+Manager of Consultant Relations
+Manager öffentlicher Verkehr, Verkehrsökologe, Verkehrsplaner, Verkehrsmanager
+Manager Research Administration, Manager of Research Administration
+Marketing Controller, Controller, Marketingaktivitäten-Steuermann
+Marketingkommunikations-Spezialist, Marketing Communications Specialist, Kommunikationsmanager
+Marketingleiter, Head of Marketing, CMO
+Marketingplaner, Marketing Support Manager, Absatzplaner
+Marktforscher, Markt- und Werbeforscher, Market Research Manager, Research Officer, Market Intelligence Manager, Marktanalyst
+Marktmanager, Kundensegment-Betreuer
+Materialwirtschafter, Lagerlogistiker, Material-Manager
+Mathematiker, fundierte Problemstrukturierer
+Mechatroniker, mechanische Informatiker
+Media Buyer, Media-Einkäufer, Mediaassistent, Mediaexperte, Mediaplaner, Werbematerial-Einkäufer
+Mediaassistent, Media Buyer, Mediaexperte, Die rechte Hand des Media-Experten
+Mediaberater, Mediaexperte, Medialeiter, Mediaplaner, externe Mediaexperte
+Mediaexperte, Media Buyer, Mediaassistent, Mediaberater, Medialeiter, Mediaplaner, Werbemedienkenner
+Medialeiter, Media-Direktor, Mediaberater, Mediaexperte
+Mediamatiker, Multimedia-Allrounder
+Mediaplaner, Mediaassistent, Media Buyer, Mediaberater, Mediaexperte, Werbemedien-Analysierer
+Mediator, Change Manager, Community Interpreter, Streitschlichter
+Medical Advisor, Medical Manager, Scientific Affairs Specialist, medizinwissenschaftliche Berater
+Medical Manager, Medical Advisor, Scientific Affairs Specialist, medizinische Kundenberater
+Medical Research Associate, MRA
+Medical Writer, medizinische Forschungsberichtschreiber
+Medien- und Informationsdienstmanager, Fachangestellter für Medien- und Informationsdienst, Mediendoku-Spezialist
+Mediengestalter, Werbemediengestalter
+Medieninformatiker, Medien-Schnittstellen-Informatiker
+Medizindokumentar, Dokumentalist
+Medizinökonom, Gesundheitsökonom
+Merchandiser, Visual-Merchandiser, Layouter, Sales Promoter, Warenpräsentations-Optimierer
+Messebeauftragter, Messeorganisator, Ausstellungsorganisator, Messe-Koordinator
+Meteorologe, Wetter-Vorhersager
+Microsoft Certified Systems Engineer MCSE, Microsoft Certified Professional, Microsoft-Ingenieur
+Middleware Consultant, Hard- und Software-Schnittstellenmanager
+Mikrotechniker, Nanotechniker
+MIS-Spezialist, MIS Manager, ERP Spezialist, Entscheidungsinformations-Systemmanager
+Mitarbeiter Communications, Marketingkommunikationsspezialist
+Mobilitätsberater, Mobilitätsmanager, Mobilitätskoordinator, Verkehrstechniker
+Moderator (Medien), Gesprächsrundenleiter
+Modeschau-Koordinator, Eventmanager
+Multimedia-Autor, Online-Redakteur, Online-Redaktor, Multimedia-Designer, Multimedia-Didaktiker, Multimedia-Konzepter, Online Redakteur
+Multimedia-Designer, Multimedia-Autor, Multimedia-Didaktiker, Multimedia-Konzepter, Multimedia-Koordinator
+Multimedia-Didaktiker, Multimedia-Autor, Multimedia-Designer
+Multimedia-Konzepter, Multimedia-Konzepter, Storyboarder, Multimedia-Autor, Multimedia-Designer, Multimedia-Koordinator, New Media-Konzepter, Multimedia-Allrounder
+Multimedia-Koordinator, Multimedia-Designer, Multimedia-Konzepter, New Media Consultant
+Multimedia-Marktforscher, Online Marktforscher, Usability Engineer
+Multimedia-Produzent, Multimedia-Producer, Multimedia-Developer
+Museumsleiter, Museums-CEO
+Mystery Fair Visitor, Mystery Shopper
+Mystery Shopper, Mystery Fair Visitor
+Netzwerkadministrator, Network-Administrator, Network-(System-)Engineer, Netzwerkspezialist, Netzwerkmanager, Net-work-Consultant, Datenbankadministrator, PC/LAN-Supporter
+Netzwerktechniker, Netzwerk-Techniker, Fernmeldespezialist
+New Business Developer, Business Development Manager
+New Media Consultant, Multimedia-Koordinator
+New Media-Konzepter, New Media-Conceptioner, Konzeptor, Multimedia-Konzepter
+Non Profit Manager, Campaigner
+Notar, Grundbuchverwalter
+Oekodesigner, Oekodesigner
+Oekotrophologe, Oekotrophologe, Ernährungsberater
+Online Marktforscher, Multimedia-Marktforscher
+Online Moderator, Chat Supporter, Community Manager
+Online Redakteur, Online-Redaktor, Content Manager, Journalist, Multimedia-Autor
+Operations Manager, Head of Operations
+Organisator, Organisationsspezialist, Organisations-Spezialist, Wirtschaftsorganisator, organisatorische Gestalter
+Outplacement-Berater, Outplacement Consultant
+Outsourcing-Berater, Outsourcing-Spezialist, Outsourcing-Consultant
+Paralegal, Anwaltssekretär, Die rechte Hand des Anwaltes
+Parteisekretär, Departementsekretär, Partei-COO
+Patentanwalt, Ideen- und Markenschützer
+Patent-Assessor, Patentingenieur
+PC_LAN-Supporter, PC-Administrator, PC-Koordinator, Datenbankadministrator, Netzwerkadministrator, Die User-Anlaufstelle
+Pensionskassenbetreuer, Pensionskassen-Experte, Pensionskassenleiter, Vorsorge-Betreuer
+Pensionskassen-Experte, Pensionskassenbetreuer
+Pensionskassenleiter, Pensionskassenbetreuer
+Personalassistent, HR-Assistent
+Personalberater, Consultant Human-Resources, Research-Consultant, Headhunter
+Personalentwickler, Trainer, Training Manager, Professional Development Manager
+Personalfachmann, HR Spezialist, HR Manager
+Personalleiter, HR-Leiter, Personalverantwortlicher, Personalchef, Leiter Human Resources, Chief Personnel Officer, Belegschaftsverantwortliche
+Personalrekrutierer, Personalberater, Recruiter, Personalmarketer
+Pharmareferent, Pharmaberater, Ã„rztebesucher, Verkaufsaussendienst, Ã„rztebesucher
+Pilot (Zivile Verkehrsluftfahrt), Berufsflugzeugführer, Flieger
+Pitch Consultant, Vermittler, Marketingmandatsvermittler
+Planer Marketingkommunikation, Werbeplaner
+Politologe, Politischer Wissenschaftler, Politwissenschaftler, Politikprofi
+Portal Manager, Portal Builder
+Postkaufmann, Betriebssekretär
+PR-Assistent, Public Relations Assistent
+PR-Berater, Public Relations Berater
+Pressesprecher, Pressereferent, Kommunikationsmanager, Das Unternehmens-Sprachrohr
+Price Manager, Preismanager, Pricing-Spezialist, Price Scout, Tarifmanager
+Private Equity Analyst, Buy Side Equity Analyst, Finanzanalyst
+Privatkundenberater, Individualkundenberater
+PR-Manager, Public Relations Manager, Public Affairs and Communications Manager, Das Unternehmens-Sprachrohr
+Product Engineer, Manager Product Development, Produktmanager
+Produktionsdesigner, Prozesskonzepter
+Produktionsplaner Rechenzentrum, RZ-Produktions-Planer, RZ-Produktionsplaner
+Produktivitätsmanager, Performance Manager
+Produktmanager, PM, Product Manager, Segment Product Manager, Absatzplaner, Category Manager
+Projektleiter, Project Leader, Projektmanager
+Projektmanager, Projektleiter
+Prozessmanager, Prozessfachmann, Prozessverantwortlicher, Business Process Analyst, Accounting-Project-Manager, Prozessorganisationsberater, Schnittstellen-Spezialist, Ablaufoptimierer
+Prozessorganisationsberater, Organisationsberater, Prozessmanager, Ablaufoptimierungsberater
+PR-Redaktor, Public Relations Redaktor
+Qualitätsmanager, Qualitätssicherer, Quality Manager, Quality System Manager, Quality Assurance Manager, Quality Control Manager, Qualitätsfachmann, Approvals Manager, Quality Consultant, Qualitätsniveau-Garant
+Quality Consultant, TQM-Berater, TQM Consultant, Qualitätsmanager, Qualitätsniveau-Berater
+Radiospot-Produzent, Radiospot-Producer
+Rechenzentrum-Systemspezialist, RZ-Systemspezialist, RZ-Supporter, RZ-System-Spezialist, Systemspezialist
+Rechnungslegungs- und Controlling-Experte, Experte in Rechnungslegung und Controlling
+Rechnungslegungsleiter, Head of Finance Reporting
+Recyclist, Entsorger
+Regulatory Affairs Manager, Regulatory Manager, Registrierungs-Manager, Genehmigungs-Jäger
+Rektor, Schulleiter, Studiengangsleiter, Schulleiter
+Relationship Manager, Client Relationship Manager, Customer Relationship Manager, Relationship-Marketer, Beziehungsmanager, Investment Consultant, Key Account Manager, optimale Kundenbetreuer
+Reporter, News-Jäger
+Reporting Specialist, Reporting Spezialist, Controller, Zahlenaufbereiter
+Resident-Engineer, Enwicklungssupporter
+Retail Manager, Detailhandelsspezialist
+Retention Manager, Kundenbewahrer
+Rhythmiklehrer, Bewegungstrainer
+Risikocontroller, Riskmanager, Risikobeurteiler
+Riskmanager, Risikomanager, Risikocontroller, Risikooptimierer
+Runner, Medienlogistiker
+Sales Agent, Handelsvertreter, Pre Sales Agent, Verkaufsaussendienst, selbstständige Verkäufer
+Sales Manager Fixed Income Produkte, Festanlagen-Verkäufer
+Sampling Manager, Produktmuster-Verantwortlicher, Bemusterungsmanager
+SAP-Berater, SAP Consultant, SAP-Projektleiter
+SAP-Projektleiter, SAP-Manager, SAP-Berater, SAP-Modulverantwortliche
+Scan-Operator, digitale Archivierer
+Schnittstellen-Spezialist, Schnittstellenspezialist, Interface-Engineer, Prozessmanager, Schnittstellenoptimierer
+Schuldnerberater, Schuldenminimierungsberater
+Scientific Affairs Specialist, Medical Advisor, Medical Manager, wissenschaftliche Kundenberater-Supporter
+Scout, Spürnase, Trendscout, Trend- und Ideen-Aufspürer
+Screen Communicator, digitale Mediengestalter
+Screendesigner, Webdesigner, Animationsdesigner, Webpublisher, digitale Mediengrafiker
+Script Consultant, Drehbuch-Berater
+Security Specialist, IT-Security-Manager, IT-Sicherheitsgarant
+Sell Side Equity Analyst, Aktienanalyst, Aktienanalyst, Buy Side Equity Analyst, Finanzanalyst
+SHE Manager, Sicherheitsbeauftragter, Sicherheitsingenieur, Personenschutzfachmann
+Sicherheitsbeauftragter, Absenzenmanager, SHE Manager, Sicherheitsingenieur, Gesundheitsschützer
+Sicherheitsingenieur, SHE Manager, Sicherheitsbeauftragter, technische Gefahrenminimierer
+Sicherheitsmanager, Sicherheitsbeauftragter, Manager Ermittlungen, Unternehmenspolizist
+SLA Manager, Service Level Agreements Manager, Service-Verhandler
+Software Testmanager, Fehler-Aufspürer
+Software-Entwickler, Software-Ingenieur, Softwareingenieur, Software Developer
+Software-Qualitätsmanager, Software-Qualitätsbeauftragter
+Software-Support-Ingenieur, Software-Supportingenieur
+Solution Architect, Solution-Engineer, IT-Lösungsplaner
+Sound Effects Editor, Geräuschemacher
+Sozialagoge, Betagtenbetreuer, Alltagsbetreuer
+Sozialbegleiter, Sozialbetreuer, Gesundheits- und Lebensberater
+Sozialmanager, Sozialdienstleistungsmanager
+Sozialpädagoge, spezialisierte Pädagoge
+Sozialversicherungs-Experte, Sozialversicherungs-Fachmann, Sozialsystem-Profi
+Sozialversicherungs-Fachmann, Sozialversicherungs-Experte, Sozialsystem-Profi
+Soziologe, Gesellschaftswissenschaftler
+Speditionsfachmann, Spediteur, Expedient, Frachtagent, Aussenhandelsfachmann
+Speditionsleiter, Leiter Spedition, Leiter Spedition und Logistik, Head of Operations, Logistikleiter, Aussenhandelsexperte
+Spielpädagoge, Lernspieler
+Sponsorenvermittler, Sponsoring Manager, Sponsoring-Agent
+Sponsoring Manager, Sponsoring Planer, Fundraiser, Sponsorenvermittler, Sympathiebonus-Investor
+Sportevent-Organisator, Eventmanager
+Sportmanager, kommerzielle Sportler
+Statistiker, Datenerhebungsspezialist, Zahlenentwicklungs-Analysierer
+Steuerexperte, Steuerberater, Tax Advisor, Erbschaftsberater, Tax Assistant, Tax Manager, Treuhänder, Wirtschaftsprüfer, Steuernoptimierer
+Storage Sales Representative
+Store Accounting Analyst, Controller, Cost Accounting Analyst, Filialcontroller
+Story Editor, Storyliner, Story-Koordinator
+Storyliner, Drehbuchautor, Story Editor
+Strassensozialarbeiter, Streetworker, Amtsvormund, Streetworker
+Strategieberater, Strategic Planning Manager
+Strategischer Planer, Strategic Planer
+Studiengangsleiter, Lehrgangsleiter, Stundiengangsmanager, Rektor, Lehrgangs-Produktmanager
+Stylist (Mode), Modellist, Modedesigner, Designer
+Supervisor, Organisationsentwickler, Organisationsberater, Coach
+Supply & Provisioning Manager, Einkäufer, Supply Chain Manager, Lieferantenvertrags-Controller
+Supply Chain Manager, Supply Manager, Supply Chain Coordinator, Supply & Provisioning Manager, Wertschöpfungsketten-Spezialist
+System Controller, Konsol-Operator
+System Ingenieur, Systemingenieur
+System Manager, Systemmanager, Anlagechef, Systemadministrator
+Systemadministrator, System Manager
+Systemanalytiker, Systemanalyst, Business Analyst, IT-Betrieb-Analytiker
+Systembetreuer, Systemsupporter
+Systemspezialist, System-Spezialist, Systemprogrammierer, Releasemanager, Release Manager, Rechenzentrum-Systemspezialist
+Talententwickler, Capability Development, Management-Nachwuchs-Coach
+Tax Assistant, Steuerexperte, Tax Manager
+Tax Manager, Steuerexperte, Tax Assistant
+Technischer Berater, Key Account Manager, Technischer Kaufmann, Technischer Kundendienstleiter, technische Kundenproblemlöser
+Technischer Kaufmann, Technischer Berater
+Technischer Kundendienstleiter, Leiter technischer Kundendienst, Montageleiter, Serviceleiter, Technical Services Manager, Technischer Berater
+Technischer Redakteur, Technikredaktor, Technical Writer, Technik-Journalist
+Technomathematiker, mathematische Techniker
+Techno-Polygraf, Systemtypograf
+Telematiker, Datenkommunikationsspezialist, Datenkommunikations-Crack
+Terminologe, Textauswerter
+Texter, Copy Director, Text-Kreative
+Tourismusexperte, Touristikmanager, Tourismusfachmann, Tourismuskoordinator, Touristikbetriebsleiter
+Tourismusfachmann, Reisefachmann, Tourismusexperte, Tourismuskoordinator
+Tourismuskoordinator, Tourismusmanager, Tourismusexperte, Tourismusfachmann
+Trade Marketing Manager, Trade Marketing Spezialist, Trade Marketer, Key Account Manager, Channel-Betreuer
+Trader, Börsenhändler
+Traffic Clerk, Ground Hostess
+Traffic Manager, Termin-Koordinator, Traffic Engineer, Trafficer
+Trailer-Produzent, Trailer Producer, Filmkomprimierer
+Travelmanager, Reisestellenleiter, Unternehmensreisen-Einkäufer
+Treasurer, Cashmanager, Treasury-Experte, Treasury-Manager, Cash Manager, Liquiditäts-Optimierer
+Treuhänder, Steuerexperte, Treuhandexperte
+Treuhandexperte, Treuhänder
+TV-Designer, Broadcast-Designer, Sendeleiter, Programmgestalter
+Uebersetzer, Dolmetscher, Dolmetscher, Gebärdensprachdolmetscher, Verhandlungsdolmetscher
+Umweltanalytiker, Umwelt-Auditor, Umwelt-Qualitätsmanager, Umweltberater, Umwelterzieher, Umweltpsychologe, Umweltschutztechniker
+Umwelt-Auditor, Auditor, Umwelt-Qualitätsmanager, Umweltanalytiker, Umweltberater, Umwelterzieher, Umweltpsychologe, Umweltschutztechniker
+Umweltberater, Consulter, Umwelt-Auditor, Umwelt-Qualitätsmanager, Umweltanalytiker, Umwelterzieher, Umweltpsychologe, Umweltschutztechniker, Energie- und Abfallexperte
+Umwelterzieher, Umwelt-Auditor, Umwelt-Qualitätsmanager, Umweltanalytiker, Umweltberater, Umweltpsychologe, Umweltschutztechniker
+Umweltpsychologe, Umwelt-Auditor, Umwelt-Qualitätsmanager, Umweltanalytiker, Umweltberater, Umwelterzieher, Umweltschutztechniker
+Umwelt-Qualitätsmanager, Umwelt-Auditor, Umweltanalytiker, Umweltberater, Umwelterzieher, Umweltpsychologe, Umweltschutztechniker, Umweltqualitätseinhalter
+Umweltschutztechniker, Abfalltechniker, Recyclingtechniker, Umwelt-Auditor, Umwelt-Qualitätsmanager, Umweltanalytiker, Umweltberater, Umwelterzieher, Umweltpsychologe, Abfallprozessoptimierer
+Underwriter, Casuality Underwriter
+Unternehmensberater, Consultant, Management Consultant, Business Consultant, Associate, externe Managementproblemlöser
+Usability Consultant, Usability Product Specialist, User Interface Designer, funktionsorientierte Berater
+Usability Engineer, Software-Ergonome, Functional Designer, Multimedia-Marktforscher, Usability Product Specialist, funktionsorientierte Designer
+Usability Product Specialist, Usability Fachmann, Usability Consultant, Usability Engineer, funktionsorientierte Internetoptimierer
+User Interface Designer, Usability Consultant
+User Supporter, Benützerunterstützer, PC-Supporter, Customer Application Engineer, Benutzer-Unterstützer
+Venture Capitalist, Investment Manager, Beteiligungsmanager, finanzielle Start-up-Betreuer
+Veranstaltungstechniker, Roadie
+Verhandlungsdolmetscher, Dolmetscher, Gebärdensprachdolmetscher, Uebersetzer
+Verkaufsaussendienst, Verkaufsberater, Agent, Sales, Vertreter, Handelsreisender, Aussendienstverkäufer, Aussendienstmitarbeiter, Verkäufer, Verkaufsrepräsentant, AD-Mitarbeiter, Pharmareferent, Sales Agent, Verkaufsinnendienst
+Verkaufsförderer, Sales Promotor
+Verkaufsingenieur, Sales Engineer, technische Verkäufer
+Verkaufsinnendienst, Verkäufer, Projekt Manager Offertwesen, Verkaufsaussendienst, Ladenverkäufer
+Verkaufskoordinator, Sales Support, Verkaufssupport, Verkaufsunterstützer
+Verkaufsleiter, Area Sales Manager, Chef-Verkäufer
+Verkehrsökologe, Manager öffentlicher Verkehr
+Verkehrsplaner, Manager öffentlicher Verkehr
+Versicherungsbroker, Versicherungsvermittler
+Versicherungsfach-Experte, Versicherungsfachmann
+Versicherungsfachmann, Versicherungsfach-Experte
+Verwaltungsfachmann für Personalvorsorge
+Verwaltungsrat, Profi-Verwaltungsrat, Aktionärsvertreter
+Video Editor, Cutter, Filmeditor, Film- und Videoeditor
+Völkerkundler, Ethnologe
+Volkswirtschafter, Ökonom, Economist, Makroökonom
+Web Merchant, Webmaster
+WebLearning Tutor, eLearning Tutor, Mediendidaktiker
+Webmaster, Websystem-Betreuer, Internet-Spezialist, Web Merchant
+Webpublisher, Internet-Designer, Screendesigner
+Welcome & Sales Manager, Empfangsmanager
+Werbegrafiker, Grafiker, Layouter, Designer
+Werbeleiter, Account Executive, Etat-Direktor, Account Director
+Werbetexter, Texter, Textkreative
+Werkleiter, Plant Manager, Fabrik-Chef
+Wertschriftenhändler, Wertpapierspezialist
+Wildlife Manager, Tierschützer
+Wirtschaftsprüfer, Auditor, Aktuar, Steuerexperte
+Wissensbroker, Knowledge Broker, Wissensmakler, Wissensmanager, Wissenslieferant
+Wissensmanager, Knowledge Manager, Wissensbroker
+Yield Manager, Absatzchancen-Maximierer
+Zielgruppenexperte, Kundensegmentierer
+Zivilstandesbeamter, Gemeindeammann, Eheschliesser

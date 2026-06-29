@@ -1,0 +1,22 @@
+# Async HTTP client for embedding API calls
+aiohttp>=3.8.0
+
+# Existing dependencies (make sure these are installed)
+fastapi
+uvicorn
+elasticsearch
+sentence-transformers
+scikit-learn
+numpy
+requests
+pydantic
+starlette
+spacy
+textacy
+torch
+PyPDF2
+python-docx
+Pillow
+pytesseract
+langdetect
+compound-split
